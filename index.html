@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Penjualan Buket</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Buket Arny Daely</div>
+        <ul class="menu">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#produk">Produk</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="beranda">
+    <div class="hero-text">
+        <h1>Buket Cantik untuk Momen Spesialmu</h1>
+        <p>
+            Menyediakan buket bunga, buket uang, buket snack, dan buket wisuda
+            dengan desain elegan, rapi, dan harga terjangkau.
+        </p>
+
+        <a href="https://wa.me/6281234567890?text=Halo%20kak,%20saya%20ingin%20pesan%20buket"
+           target="_blank" class="btn-wa">
+            <i class="fa-brands fa-whatsapp"></i> Pesan Sekarang
+        </a>
+    </div>
+
+    <div class="slider">
+        <img src="img/buket1.jpg" class="slide active" alt="Buket Bunga">
+        <img src="img/buket2.jpg" class="slide" alt="Buket Uang">
+        <img src="img/buket3.jpg" class="slide" alt="Buket Snack">
+    </div>
+</section>
+
+<section class="produk" id="produk">
+    <h2>Produk Buket</h2>
+    <p class="subtitle">Pilihan buket terbaik untuk hadiah spesial</p>
+
+    <div class="produk-container">
+
+        <div class="card">
+            <img src="img/buket1.jpg" alt="Buket Bunga">
+            <h3>Buket Bunga</h3>
+            <p>Desain elegan dan cocok untuk hadiah romantis.</p>
+            <span>Mulai Rp75.000</span>
+            <a href="https://wa.me/6281234567890?text=Halo%20kak,%20saya%20ingin%20pesan%20Buket%20Bunga"
+               target="_blank">Pesan via WhatsApp</a>
+        </div>
+
+        <div class="card">
+            <img src="img/buket2.jpg" alt="Buket Uang">
+            <h3>Buket Uang</h3>
+            <p>Cocok untuk wisuda, ulang tahun, dan acara spesial.</p>
+            <span>Mulai Rp100.000</span>
+            <a href="https://wa.me/6281234567890?text=Halo%20kak,%20saya%20ingin%20pesan%20Buket%20Uang"
+               target="_blank">Pesan via WhatsApp</a>
+        </div>
+
+        <div class="card">
+            <img src="img/buket3.jpg" alt="Buket Snack">
+            <h3>Buket Snack</h3>
+            <p>Buket unik berisi snack favorit dengan tampilan menarik.</p>
+            <span>Mulai Rp85.000</span>
+            <a href="https://wa.me/6281234567890?text=Halo%20kak,%20saya%20ingin%20pesan%20Buket%20Snack"
+               target="_blank">Pesan via WhatsApp</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="galeri" id="galeri">
+    <h2>Galeri Buket</h2>
+    <p class="subtitle">Beberapa contoh buket cantik pilihan pelanggan</p>
+
+    <div class="galeri-container">
+        <img src="img/buket1.jpg" alt="Galeri Buket 1">
+        <img src="img/buket2.jpg" alt="Galeri Buket 2">
+        <img src="img/buket3.jpg" alt="Galeri Buket 3">
+        <img src="img/buket4.jpg" alt="Galeri Buket 4">
+        <img src="img/buket5.jpg" alt="Galeri Buket 5">
+        <img src="img/buket6.jpg" alt="Galeri Buket 6">
+    </div>
+</section>
+
+<section class="tentang">
+    <h2>Tentang Kami</h2>
+    <p>
+        Buket Arny Daely adalah usaha kreatif yang menyediakan berbagai jenis buket
+        untuk wisuda, ulang tahun, anniversary, dan hadiah spesial lainnya.
+        Kami mengutamakan kualitas, kerapian, dan kepuasan pelanggan.
+    </p>
+</section>
+
+<section class="kontak" id="kontak">
+    <h2>Hubungi Kami</h2>
+    <p>Untuk pemesanan, silakan hubungi WhatsApp atau lihat katalog kami di TikTok.</p>
+
+    <div class="kontak-link">
+        <a href="https://wa.me/6285260309801?text=Halo%20kak,%20saya%20ingin%20pesan%20buket"
+           target="_blank" class="wa">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+
+        <a href="https://www.tiktok.com/@arnidaeli3"
+           target="_blank" class="tiktok">
+            <i class="fa-brands fa-tiktok"></i> TikTok
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Buket Arny Daely. All Rights Reserved.</p>
+</footer>
+
+<a href="https://wa.me/6281234567890?text=Halo%20kak,%20saya%20ingin%20pesan%20buket"
+   class="floating-wa" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script>
+    let slides = document.querySelectorAll(".slide");
+    let index = 0;
+
+    setInterval(() => {
+        slides[index].classList.remove("active");
+        index = (index + 1) % slides.length;
+        slides[index].classList.add("active");
+    }, 3000);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,376 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5f8;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #ff69b4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #ffe6f1;
+}
+
+/* HERO */
+.hero {
+    min-height: 90vh;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background: linear-gradient(135deg, #ffe0ec, #fff5f8);
+}
+
+.hero-text {
+    max-width: 550px;
+    animation: fadeLeft 1.2s ease;
+}
+
+.hero-text h1 {
+    font-size: 52px;
+    color: #ff3f9f;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn-wa {
+    display: inline-block;
+    background: #25d366;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.btn-wa:hover {
+    transform: scale(1.05);
+}
+
+/* SLIDER */
+.slider {
+    width: 430px;
+    height: 430px;
+    position: relative;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(255,105,180,0.4);
+    animation: fadeRight 1.2s ease;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+/* SECTION */
+.produk,
+.galeri,
+.tentang,
+.kontak {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.produk h2,
+.galeri h2,
+.tentang h2,
+.kontak h2 {
+    font-size: 40px;
+    color: #ff3f9f;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    margin-bottom: 45px;
+    color: #666;
+}
+
+/* PRODUK */
+.produk-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 310px;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    transition: 0.4s;
+    animation: fadeUp 1s ease;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 35px rgba(255,105,180,0.35);
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #ff3f9f;
+    margin: 20px 0 10px;
+}
+
+.card p {
+    padding: 0 20px;
+    color: #555;
+}
+
+.card span {
+    display: block;
+    margin: 15px 0;
+    font-weight: bold;
+    color: #222;
+}
+
+.card a {
+    display: inline-block;
+    margin-bottom: 25px;
+    background: #ff69b4;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover {
+    background: #ff3f9f;
+}
+
+/* GALERI */
+.galeri {
+    background: #ffe6f1;
+}
+
+.galeri-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.galeri-container img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    transition: 0.4s;
+}
+
+.galeri-container img:hover {
+    transform: scale(1.05);
+}
+
+/* TENTANG */
+.tentang {
+    background: white;
+}
+
+.tentang p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* KONTAK */
+.kontak-link {
+    margin-top: 30px;
+}
+
+.kontak-link a {
+    display: inline-block;
+    margin: 10px;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.wa {
+    background: #25d366;
+}
+
+.tiktok {
+    background: #111;
+}
+
+.kontak-link a:hover {
+    transform: translateY(-5px);
+}
+
+/* FOOTER */
+footer {
+    background: #ff69b4;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* FLOATING WHATSAPP */
+.floating-wa {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    background: #25d366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    z-index: 999;
+    animation: pulse 1.5s infinite;
+}
+
+/* ANIMASI */
+@keyframes fadeLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeRight {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.12);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .slider {
+        width: 330px;
+        height: 330px;
+    }
+
+    .galeri-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .galeri-container {
+        grid-template-columns: 1fr;
+    }
+}
